@@ -155,7 +155,7 @@ const Index = () => {
           <div className="relative max-w-4xl mx-auto">
             <div className="bg-white rounded-2xl shadow-2xl p-1 border">
               <img 
-                src="/placeholder.svg" 
+                src={import.meta.env.BASE_URL + "placeholder.svg"} 
                 alt="Dashboard DevAudit AI" 
                 className="w-full rounded-xl"
               />
